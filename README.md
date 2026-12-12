@@ -5,6 +5,7 @@
 ## 数据
 
 - `out/posts.jsonl` — 该赛事论坛中标签为「文章」(`type=0`) 的全部帖子，11125 篇，每行一条 JSON，共 31 个字段（标题、作者、正文 `originalBody`、标签、浏览/评论/赞、发布时间等）。
+- [点击下载 out.7z（40 MB）](https://github.com/Xpercent/tianchi-qoder-forum-archive/releases) — 数据不随仓库分发，从 Releases 获取，解压后即 `out/posts.jsonl`
 
 ## 脚本
 
